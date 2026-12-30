@@ -1,0 +1,77 @@
+{
+	"BundleName" : null,
+	"Hats" : [
+	],
+	"Visors" : [
+		{
+			"Main" : {
+				"Hash" : "1f9f71f774f1736128e716f68e8a2bb5",
+				"Address" : "mb4tLuEbc_Main.png",
+				"ExIsFront" : False,
+				"AnimSync" : 0
+			},
+			"Move" : {
+				"Hash" : "1f9f71f774f1736128e716f68e8a2bb5",
+				"Address" : "mb4tLuEbc_Move.png",
+				"ExIsFront" : False,
+				"AnimSync" : 0
+			},
+			"EnterVent" : {
+				"Hash" : "1f9f71f774f1736128e716f68e8a2bb5",
+				"Address" : "mb4tLuEbc_EnterVent.png",
+				"ExIsFront" : False,
+				"AnimSync" : 0
+			},
+			"ExitVent" : {
+				"Hash" : "1f9f71f774f1736128e716f68e8a2bb5",
+				"Address" : "mb4tLuEbc_ExitVent.png",
+				"ExIsFront" : False,
+				"AnimSync" : 0
+			},
+			"Preview" : {
+				"Hash" : "1f9f71f774f1736128e716f68e8a2bb5",
+				"Address" : "mb4tLuEbc_Preview.png",
+				"ExIsFront" : False,
+				"AnimSync" : 0
+			},
+			"Adaptive" : False,
+			"BehindHat" : False,
+			"BackmostBack" : False,
+			"Fixed" : False,
+			"Name" : "狼花バイザー",
+			"Author" : "rouka_toiro",
+			"Package" : "RRR",
+			"IsUnlockable" : False,
+			"FPS" : 1,
+			"IsLocalizable" : True
+		}
+	],
+	"Nameplates" : [
+		{
+			"Plate" : {
+				"Hash" : "774d8e8dc336ccbce3ce4f82e6ae0fbc",
+				"Address" : "KZq9ryw_Plate.png",
+				"ExIsFront" : False,
+				"AnimSync" : 0
+			},
+			"AdaptiveInFront" : True,
+			"Name" : "キューブ",
+			"Author" : "rouka_toiro",
+			"Package" : "RRR",
+			"IsUnlockable" : False,
+			"FPS" : 1,
+			"IsLocalizable" : True
+		}
+	],
+	"Stamps" : [
+	],
+	"Packages" : [
+		{
+			"Package" : "RRR",
+			"Format" : "RRR",
+			"Priority" : 1,
+			"IsLocalizable" : True
+		}
+	],
+	"IsLocalizable" : True
+}
